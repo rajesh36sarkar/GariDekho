@@ -1,0 +1,1 @@
+export { useTranslation as default } from 'react-i18next';
